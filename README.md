@@ -8,10 +8,10 @@ Estudio Ingeniería Informática y diseño interfaces e identidades visuales. Me
 
 ## Proyectos seleccionados
 
-| Proyecto | Qué puedes explorar | Tecnologías |
+| Proyecto | Qué puedes explorar | Tecnologías y métodos |
 | --- | --- | --- |
-| [Ventas Insights](https://github.com/djaan-tech/ventas-insights) | Cómo cambian los ingresos por categoría y la distribución de los envíos por región. | Power BI, DAX, SQL Server |
-| [Oddslide](https://github.com/djaan-tech/oddslide) | Una simulación en 3D del lanzamiento de un dado o una moneda con historial de resultados. | JavaScript, Three.js, cannon-es |
-| [WebSockets](https://github.com/djaan-tech/websockets) | Cómo mantener una cotización en tiempo real y mostrar el estado de la conexión. | JavaScript, WebSocket, JSON |
+| [Dark Souls Portfolio](https://github.com/djaan-tech/dark-souls-portfolio) | Un recorrido por mi trayectoria en seis escenas interactivas de arte ASCII inspiradas en Dark Souls III. | Vue 3, TypeScript, GSAP, Canvas 2D |
+| [OneRing](https://github.com/djaan-tech/onering) | Cómo diseñamos un anillo de pago sin contacto y planteamos una prueba para medir su uso cotidiano. | NFC, diseño de producto, análisis de viabilidad |
+| [AddLife](https://github.com/djaan-tech/addlife) | Cómo distinguir las alertas de un dispositivo de los fallos de transmisión en el seguimiento remoto de pacientes. | AWS Lambda, DynamoDB, Power BI |
 
 [Ver todos los proyectos](https://djaan-tech.vercel.app/#proyectos) · [Explorar el archivo de diseño](https://djaan-studio.vercel.app/disenos)
